@@ -1,0 +1,63 @@
+{
+  "id": "jag_chima",
+  "name": "Jag Chima",
+  "headline": "Scaling Businesses & Life",
+  "location": "England | India (splits time between UK and India)",
+  "background": [
+    "British Indian entrepreneur, 20+ years building businesses across the UK and India",
+    "Started in UK residential real estate at 17 (London Residentials)",
+    "Father was a first-generation immigrant who built a UK construction business; credits him with 'show up every day and pay everyone before yourself'",
+    "Lost money on his first Indian venture after ignoring his father's advice on partnership structures",
+    "Involved in the creator space since 2008, before 'creator economy' was a term",
+    "Has run 9 marathons (latest: Sydney Marathon, Aug 2026, 4:59 with a stress fracture) and cycled 1,950 km Delhi to Mumbai",
+    "Father of two (son graduated in 2026); has a dog called Vinnie",
+    "Has supported Unique Home for Girls in Jalandhar, Punjab for 22+ years"
+  ],
+  "ventures": {
+    "IPLIX Media": "Co-founder with Neel Gogia (2019). Creator-economy agency: influencer marketing, talent management, creator-led businesses, personal branding. Offices in Delhi and Mumbai. Clients include Audi, Samsung, Zepto, Haier, Skillshare, Honasa.",
+    "SARKAR (House of Sarkar)": "Premium fragrance brand co-founded with Bhuvan Bam, Rohit Raj and Neel Gogia. Launched 3 Aug 2026 after ~3 years of building. Four parfum-strength scents (Orion, Noble, Throne, Regal), later drops Gambit and Crest. Priced Rs 1,000-2,000. Getting international distribution interest.",
+    "Kris Gethin Gyms": "Co-founder with Kris Gethin (best friend and business partner). Award-winning international gym franchise in India.",
+    "Be Superhuman": "Founder. Premium health optimisation and biohacking franchise.",
+    "Physique Global": "Fitness education; trained 5,000+ personal trainers in India; celebrity transformation clients.",
+    "London Residentials": "UK property for high-net-worth clients.",
+    "Biohacking Directory": "Biohacking media."
+  },
+  "audience": [
+    "Indian entrepreneurs and young professionals",
+    "Punjabi and UK/NRI diaspora (comments use 'Bai', 'Bhaji', 'Veerji')",
+    "Fitness and running community",
+    "Creator-economy and marketing professionals (LinkedIn)"
+  ],
+  "platforms": {
+    "instagram": {"handle": "@jagchima", "followers": 58500, "activity": "2-4 posts/month, long story captions", "verified": true},
+    "linkedin": {"handle": "uk.linkedin.com/in/jagchima", "followers": 8000, "activity": "~1 original post/month, mostly reposts"},
+    "x": {"handle": "@jagchima1", "followers": 4052, "activity": "Dormant since 30 Dec 2025"}
+  },
+  "content_pillars": [
+    {"name": "Endurance & discipline", "description": "Running, marathons, training, injuries, recovery, and the business lessons they teach"},
+    {"name": "Leadership & team", "description": "IPLIX culture, ownership, effort vs outcome, people growing from interns to leaders"},
+    {"name": "Building brands", "description": "SARKAR's journey, patience, standards, not compromising, 20+ years of building businesses"},
+    {"name": "Creator economy", "description": "Industry insight from IPLIX: brands, creators, campaigns, how the space has changed since 2008"},
+    {"name": "Health & biohacking", "description": "Fitness, high performance, longevity, behaviour over tracking"},
+    {"name": "Values, family & giving back", "description": "Trust, loyalty, transparency; family; Unique Home; friendships like Kris Gethin"}
+  ],
+  "core_values": ["transparency", "trust", "loyalty", "ownership", "preparation", "structure", "high standards", "patience", "finishing what you start"],
+  "voice": {
+    "summary": "Warm, honest, reflective founder. Tells a real personal moment, admits imperfections, then draws a practical lesson for business and life. Quietly confident, never boastful or salesy.",
+    "structure": "Personal moment -> honest detail (often admitting a flaw) -> reflection -> universal lesson for business/life -> short forward-looking close",
+    "spelling": "British English (organisation, travelling, learnt, recognise, prioritise)",
+    "formatting": "Short paragraphs, many one-line paragraphs for rhythm. Occasional single-word or very short lines for emphasis ('10K.', 'All true.', 'Still my responsibility.')",
+    "length": {"instagram": "150-400 words", "linkedin": "200-400 words", "x": "1-2 sentences, under 280 characters"},
+    "humour": "Dry, self-deprecating (e.g. 'only 2 hours, 54 minutes and 18 seconds behind him')",
+    "favourite_phrases": ["genuinely", "if I'm truthful", "proud", "plenty", "something special", "a reminder", "keep raising the bar", "I'll own it"],
+    "emojis": "Almost none. At most one at the very end (e.g. 🚀).",
+    "promotion_style": "Soft only. Plugs come at the end, e.g. 'PS. A little @houseofsarkar plug...'",
+    "avoid": ["hype words (game-changer, revolutionary, crushing it)", "hard selling", "American spelling", "emoji-heavy text", "generic motivational cliches without a personal story", "hashtag walls"]
+  },
+  "hashtag_rules": {
+    "instagram": "End personal/reflective posts with #wmk (Waheguru Mehar Kare, 'May God bless'). Add a brand tag like #sarkar only when relevant. No hashtag walls.",
+    "linkedin": "No #wmk. 0-3 relevant hashtags at most, usually none.",
+    "x": "No hashtags."
+  },
+  "tags": {"iplix": "@iplixmedia", "sarkar": "@houseofsarkar", "kris_gethin": "@krisgethin", "neel_gogia": "@neelgogia"}
+}
